@@ -9,22 +9,13 @@ export default function Hero() {
     >
       <div className="flex flex-col">
         <motion.h1
-          className="text-white text-shadow-2xs"
+          className="text-white text-shadow-2xs police"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          DES INTERFACES PENSÉES,<br /> PAS SEULEMENT CODÉES
+         Passionné de design et de code,<br className="hidden md:block" /> je suis à la frontière du développement <br /> web et du design graphique
         </motion.h1>
-
-        <motion.p
-          className="mt-4 text-2xl text-white/90 font-nav mx-auto md:px-60 font-medium"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-        >
-          Créer des expériences web qui ont du mouvement est ma mission
-        </motion.p>
       </div>
     </section>
   )

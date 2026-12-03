@@ -6,7 +6,6 @@ import Technologies from './components/Technologies'
 import Projets from './components/Projets' 
 import CTA from './components/CTA' 
 import Contact from './components/Contact' 
-import Footer from './components/Footer' 
 import './index.css'
 
 function App() {
@@ -20,7 +19,6 @@ function App() {
      <Projets/>
      <CTA/>
      <Contact/>
-     <Footer/>
     </>
   )
 }
