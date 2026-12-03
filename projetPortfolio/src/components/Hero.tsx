@@ -7,7 +7,7 @@ export default function Hero() {
       id="accueil" className="relative overflow-hidden px-6 py-6 md:py-24 text-center bg-cover bg-center m-8 rounded-2xl "
       style={{ backgroundImage: `url(${BASE}Images/color.svg)` }}
     >
-      <div className="flex flex-col">
+      <div className="flex flex-col items-center">
         <motion.h1
           className="text-white text-shadow-2xs police"
           initial={{ opacity: 0, y: 20 }}
