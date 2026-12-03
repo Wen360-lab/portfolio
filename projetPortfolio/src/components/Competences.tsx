@@ -17,7 +17,7 @@ export default function Competences() {
         <div className="flex flex-col md:flex-row gap-10 justify-center">
             {/* Colonne 1 : Compétences techniques */}
             <motion.div
-                className="flex-1 text-justify md:text-left"
+                className="flex-1 text-left"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -41,7 +41,7 @@ export default function Competences() {
 
             {/* Colonne 2 : Compétences transversales */}
             <motion.div
-                className="flex-1  text-justify md:text-left"
+                className="flex-1 text-left"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -78,7 +78,7 @@ export default function Competences() {
 
             {/* Colonne 3 : Qualités personnelles */}
             <motion.div
-                className="flex-1  text-justify md:text-left"
+                className="flex-1  text-left"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
