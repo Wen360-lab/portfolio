@@ -59,18 +59,17 @@
 [data-theme="dark"] {
 
     --bg: var(--navy);
-    --surface: #000111;
+    --surface: #000000;
     --gray: #E8F4FA;
     --dark: #E8F4FA;
-    /* --navy: #E8F4FA; */
     --blue-light: var(--navy); 
     --titre-hero: var(--teal);
     --bg-dark: var(--navy);
     --accent: var(--orange);
     --accent-secondary: var(--yellow);
     --text: #FFFFFF;
-    --text-dark: var(--teal);   /* redevient #8ECAE6, lisible sur fond sombre */
-    --text-h: var(--teal);      /* titres -> blue-light, comme tu l'avais décidé */
+    --text-dark: var(--teal);   
+    --text-h: var(--teal);      
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
   

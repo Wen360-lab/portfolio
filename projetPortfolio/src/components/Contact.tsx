@@ -8,7 +8,7 @@ const contacts = [
     titre: 'Où me trouver ?',
     texte: (
       <>
-        Basé à <span className="text-accent">Libreville</span>, disponible pour des missions en remote partout dans le monde.
+        Basé à <span className="text-accent">Libreville</span>,je suis ouvert pour des missions à l'international.
       </>
     ),
   },

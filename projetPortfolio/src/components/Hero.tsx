@@ -4,8 +4,8 @@ const BASE = import.meta.env.BASE_URL
 export default function Hero() {
   return (
     <section
-      id="accueil" className="relative overflow-hidden px-6 py-6 md:py-24 text-center bg-cover bg-center m-8 rounded-2xl"
-      style={{ backgroundImage: `url(${BASE}Images/BgHero.jpg)` }}
+      id="accueil" className="relative overflow-hidden px-6 py-6 md:py-24 text-center bg-cover bg-center m-8 rounded-2xl "
+      style={{ backgroundImage: `url(${BASE}Images/color.svg)` }}
     >
       <div className="flex flex-col">
         <motion.h1
