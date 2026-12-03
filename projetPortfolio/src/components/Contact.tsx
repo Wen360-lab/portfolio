@@ -8,7 +8,7 @@ const contacts = [
     titre: 'Où me trouver ?',
     texte: (
       <>
-        Basé à <span className="text-accent">Libreville</span>,je suis ouvert pour des missions à l'international.
+        Basé à <span className="text-accent">Libreville</span>, je suis ouvert pour des missions à l'international.
       </>
     ),
   },
@@ -17,7 +17,7 @@ const contacts = [
     titre: 'Appelez moi',
     texte: (
       <>
-        Disponible du lundi au vendredi pour échanger sur vos projets.
+        Discutons ensemble de vos projets. Je réponds aux numéros suivants :
         <br />
         <span className="text-accent">+241 77 47 86 46</span>
         <br />
@@ -30,9 +30,16 @@ const contacts = [
     titre: 'Ecrivez moi',
     texte: (
       <>
-        La meilleure façon de me contacter, je réponds sous 24-48h.
+        Laissez moi un mail, je réponds sous 24-48h.
         <br />
-        <span className="text-accent">wenetchou330@gmail.com</span>
+        <a
+          href="https://mail.google.com/mail/?view=cm&to=wenetchou330@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-accent underline-offset-4 hover:underline"
+        >
+          wenetchou330@gmail.com
+        </a>
       </>
     ),
   },
@@ -42,25 +49,25 @@ export default function Contact() {
   return (
     <section id="contacts" className="flex flex-col m-7 rounded-2xl overflow-hidden">
 
-        {/* Image de fond avec le titre */}
-        <div
-            className="relative flex items-center justify-center h-64 bg-cover bg-center"
-            style={{ backgroundImage: `url(${BASE}Images/Libreville.png)`}}
+      {/* Image de fond avec le titre */}
+      <div
+        className="relative flex items-center justify-center h-64 bg-cover bg-center"
+        style={{ backgroundImage: `url(${BASE}Images/Libreville.png)` }}
+      >
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-black/50" />
+
+        {/* Titre au-dessus de l'overlay */}
+        <motion.h1
+          className="relative z-10 text-accent font-heading"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
         >
-            {/* Overlay */}
-            <div className="absolute inset-0 bg-black/50" />
-            
-            {/* Titre au-dessus de l'overlay */}
-            <motion.h1
-                className="relative z-10 text-accent font-heading"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5 }}
-            >
-                Contacts
-            </motion.h1>
-        </div>
+          Contacts
+        </motion.h1>
+      </div>
 
       {/* Bloc blanc avec les 3 contacts */}
       <div className="bg-(--surface) px-6 py-16">

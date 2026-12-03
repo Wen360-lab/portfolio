@@ -5,7 +5,7 @@ export default function Competences() {
     <section id="competences" className="bg-blue-light px-6 py-16 text-center">
         {/* Le titre de la section Compétences */}
         <motion.h1
-            className="text-white font-healding pb-12"
+            className="text-white font-heading pb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -15,7 +15,7 @@ export default function Competences() {
         </motion.h1>
 
         <div className="flex flex-col md:flex-row gap-10 justify-center">
-            {/* Colonne 1 : Compétences techniques */}
+            {/* Colonne 1 : Design */}
             <motion.div
                 className="flex-1 text-left"
                 initial={{ opacity: 0, y: 20 }}
@@ -23,23 +23,30 @@ export default function Competences() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.2 }}
             >
-                <h2 className="text-teal mb-4">Compétences techniques</h2>
+                <h2 className="text-teal mb-4">Design</h2>
 
-                <p className="font-nav font-semibold text-teal">Développement Front-end</p>
+                <p className="font-nav font-semibold text-teal">Design d'interface (UI/UX)</p>
                 <p className="text-white/80 mb-4">
-                    Conception et intégration d'interfaces web modernes, responsives et animées.
-                    Technologies maîtrisées : React • Next.js • TypeScript • Tailwind CSS
+                    Conception de maquettes sur Figma : tableaux de bord, formulaires, pages
+                    d'inscription. Je cherche des interfaces claires, agréables et faciles à utiliser.
                 </p>
-
                 <br />
-                <p className="font-nav font-semibold text-teal">Outils de développement</p>
+
+                <p className="font-nav font-semibold text-teal">Identité visuelle</p>
+                <p className="text-white/80 mb-4">
+                    Création de logos, de palettes de couleurs et de déclinaisons de marque,
+                    avec Figma et Inkscape.
+                </p>
+                <br />
+
+                <p className="font-nav font-semibold text-teal">Couleurs et typographie</p>
                 <p className="text-white/80">
-                    Utilisation de Git et GitHub pour le versioning, VS Code comme environnement
-                    principal, et Figma pour la conception de maquettes.
+                    Je construis des palettes cohérentes (une couleur d'accent, deux neutres)
+                    et j'associe les polices avec soin pour garder une lecture confortable.
                 </p>
             </motion.div>
 
-            {/* Colonne 2 : Compétences transversales */}
+            {/* Colonne 2 : Du design au web */}
             <motion.div
                 className="flex-1 text-left"
                 initial={{ opacity: 0, y: 20 }}
@@ -47,38 +54,32 @@ export default function Competences() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.35 }}
             >
-                <h2 className="text-teal mb-4">Compétences transversales et méthodologies</h2>
+                <h2 className="text-teal mb-4">Du design au web</h2>
 
-                <p className="font-nav font-semibold text-teal">Veille technologique</p>
+                <p className="font-nav font-semibold text-teal">Intégration de maquettes</p>
                 <p className="text-white/80 mb-4">
-                    Aptitude à apprendre en continu et à me tenir à jour sur les nouvelles
-                    technologies front-end.
+                    Je transforme mes maquettes en pages web fidèles au design, avec React,
+                    Next.js et Tailwind CSS.
                 </p>
                 <br />
 
-                <p className="font-nav font-semibold text-teal">Gestion de projets</p>
+                <p className="font-nav font-semibold text-teal">Animations</p>
                 <p className="text-white/80 mb-4">
-                    Rigoureux et méthodique, j'adopte les méthodologies agiles sur l'ensemble
-                    de mes projets.
-                </p>
-
-                <br />
-                <p className="font-nav font-semibold text-teal">Accessibilité</p>
-                <p className="text-white/80 mb-4">
-                    Je conçois des sites performants et accessibles à tous, en respectant
-                    les normes établies par le W3C.
+                    Ajout de petites animations avec Motion pour rendre une page vivante
+                    sans la surcharger.
                 </p>
                 <br />
 
-                <p className="font-nav font-semibold text-teal">Sécurité web</p>
+                <p className="font-nav font-semibold text-teal">Outils de travail</p>
                 <p className="text-white/80">
-                    La sécurité reste une priorité constante dans mes développements.
+                    Git et GitHub pour sauvegarder et partager mon travail, Vercel pour
+                    mettre mes projets en ligne, Jira pour suivre l'avancement.
                 </p>
             </motion.div>
 
             {/* Colonne 3 : Qualités personnelles */}
             <motion.div
-                className="flex-1  text-left"
+                className="flex-1 text-left"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -86,22 +87,24 @@ export default function Competences() {
             >
                 <h2 className="text-teal mb-4">Qualités personnelles</h2>
 
-                <p className="font-nav font-semibold text-teal">Résolution de problèmes</p>
+                <p className="font-nav font-semibold text-teal">Créativité</p>
                 <p className="text-white/80 mb-4">
-                    Bonne capacité d'analyse et de recherche de solutions.
+                    J'aime imaginer des identités et des interfaces qui ont un caractère,
+                    et m'entraîner avec des défis comme le Daily UI Challenge.
                 </p>
                 <br />
 
-                <p className="font-nav font-semibold text-teal">Curiosité et adaptabilité</p>
+                <p className="font-nav font-semibold text-teal">Persévérance et débrouillardise</p>
                 <p className="text-white/80 mb-4">
-                    Un goût profond pour l'apprentissage de nouvelles technologies.
+                    Face à un blocage, je cherche, j'essaie et je ne lâche pas avant
+                    d'avoir trouvé une solution.
                 </p>
                 <br />
 
-                <p className="font-nav font-semibold text-teal">Communication et empathie</p>
+                <p className="font-nav font-semibold text-teal">Curiosité</p>
                 <p className="text-white/80">
-                    J'aime travailler en équipe et être à l'écoute des besoins réels
-                    de mes clients.
+                    Un vrai goût pour apprendre de nouveaux outils et de nouvelles façons
+                    de faire.
                 </p>
             </motion.div>
         </div>

@@ -1,17 +1,26 @@
 import { motion } from 'motion/react'
-import { FaReact, FaHtml5, FaCss3Alt, FaJs, FaFigma, FaGitAlt, FaGithub } from 'react-icons/fa'
+import { FaReact, FaHtml5, FaCss3Alt, FaJs, FaFigma, FaGitAlt, FaGithub, FaImage } from 'react-icons/fa'
 import { RiTailwindCssFill, RiNextjsFill } from 'react-icons/ri'
+import { SiInkscape, SiFramer, SiVercel } from 'react-icons/si'
 
 const technos = [
-  { name: 'Html', icon: FaHtml5 },
+  // Design
+  { name: 'Figma', icon: FaFigma },
+  { name: 'Inkscape', icon: SiInkscape },
+  // { name: 'Canva', icon: SiCanva },
+  { name: 'Photopea', icon: FaImage },
+  // Intégration web
+  { name: 'HTML', icon: FaHtml5 },
   { name: 'CSS', icon: FaCss3Alt },
   { name: 'JavaScript', icon: FaJs },
-  { name: 'Figma', icon: FaFigma },
+  { name: 'React.js', icon: FaReact },
+  { name: 'Next.js', icon: RiNextjsFill },
+  { name: 'Tailwind CSS', icon: RiTailwindCssFill },
+  { name: 'Motion', icon: SiFramer },
+  // Outils de travail
   { name: 'Git', icon: FaGitAlt },
-  { name: 'Github', icon: FaGithub },
-  { name: 'Reactjs', icon: FaReact },
-  { name: 'Tailwindcss', icon: RiTailwindCssFill },
-  { name: 'Nextjs', icon: RiNextjsFill },
+  { name: 'GitHub', icon: FaGithub },
+  { name: 'Vercel', icon: SiVercel },
 ]
 
 export default function Technologies() {
