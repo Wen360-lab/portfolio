@@ -34,7 +34,7 @@ export default function Competences() {
 
                 <p className="font-nav font-semibold text-teal">Identité visuelle</p>
                 <p className="text-white/80 mb-4">
-                    Création de logos et de variantes de couleurs, avec Figma et Inkscape.
+                    Création de logos et de variantes de couleurs, avec Figma.
                 </p>
                 <br />
 

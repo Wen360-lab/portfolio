@@ -102,7 +102,7 @@ export default function Contact() {
         </div>
 
         {/* Séparateur */}
-        <div className="border-t border-white/20 my-8" />
+        <div className="border-t border-gray/20 my-8" />
 
         {/* Copyright */}
         <p className="text-gray/70 text-sm text-center">

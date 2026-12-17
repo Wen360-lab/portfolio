@@ -1,14 +1,14 @@
 import { motion } from 'motion/react'
-import { FaReact, FaHtml5, FaCss3Alt, FaJs, FaFigma, FaGitAlt, FaGithub, FaImage } from 'react-icons/fa'
+import { FaReact, FaHtml5, FaCss3Alt, FaJs, FaFigma, FaGitAlt, FaGithub } from 'react-icons/fa'
 import { RiTailwindCssFill, RiNextjsFill } from 'react-icons/ri'
-import { SiInkscape, SiFramer, SiVercel } from 'react-icons/si'
+import { SiFramer, SiVercel } from 'react-icons/si'
 
 const technos = [
   // Design
   { name: 'Figma', icon: FaFigma },
-  { name: 'Inkscape', icon: SiInkscape },
+  // { name: 'Inkscape', icon: SiInkscape },
   // { name: 'Canva', icon: SiCanva },
-  { name: 'Photopea', icon: FaImage },
+  // { name: 'Photopea', icon: FaImage },
   // Intégration web
   { name: 'HTML', icon: FaHtml5 },
   { name: 'CSS', icon: FaCss3Alt },
