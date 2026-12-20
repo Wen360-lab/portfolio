@@ -13,7 +13,7 @@ export default function About() {
 
             {/* A propos de moi : le titre */}
                 <motion.p 
-                    className="text-teal text-4xl text-center pt-10 md:pt-2 pb-12 md:text-left"
+                    className="text-teal text-4xl pt-10 md:pt-2 pb-12 text-left"
                     initial={{opacity:0, y:20}}
                     whileInView={{opacity:1, y:0}}
                     viewport={{ once: true }}

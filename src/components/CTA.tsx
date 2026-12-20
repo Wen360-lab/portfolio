@@ -5,7 +5,7 @@ const BASE = import.meta.env.BASE_URL
 
 export default function CTA() {
     return (
-        <section className='timbre -mt-5 w-full flex flex-col md:flex-row gap-10 justify-center items-center bg-(--navy) px-5 py-10'>
+        <section className='timbre -mt-5 w-full overflow-x-clip flex flex-col md:flex-row gap-10 justify-center items-center bg-(--navy) px-5 py-10'>
              {/* La section de droite : Photode profil */}
             <motion.div 
                 className="bg-accent md:w-auto rounded-2xl"

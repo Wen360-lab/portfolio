@@ -43,8 +43,8 @@ export default function Header() {
       {isOpen && (
         <motion.nav
           className="absolute top-full left-0 w-full bg-(--surface)/70 backdrop-blur-md border-b border-white/20 shadow lg:hidden"
-          initial={{ opacity: 0, x: 50 }}
-          animate={{ opacity: 1, x: 0 }}
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
         >
           <motion.ul className="flex flex-col gap-4 p-6 text-2xl text-left font-medium font-nav text-teal"
