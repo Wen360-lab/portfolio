@@ -1,6 +1,7 @@
 import { motion } from 'motion/react'
 import { FiHome, FiPhone, FiMail } from 'react-icons/fi'
 import { FaWhatsapp, FaLinkedin, FaGithub } from 'react-icons/fa'
+import {FiArrowUpRight} from 'react-icons/fi'
 const BASE = import.meta.env.BASE_URL
 
 const contacts = [
@@ -37,9 +38,10 @@ const contacts = [
           href="https://mail.google.com/mail/?view=cm&to=wenetchou330@gmail.com"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-accent underline-offset-4 hover:underline"
+          className="text-accent underline flex items-center justify-center gap-1"
         >
           wenetchou330@gmail.com
+          <FiArrowUpRight size={20} aria-hidden="true" />
         </a>
       </>
     ),

@@ -1,4 +1,5 @@
 import { motion } from 'motion/react'
+import { FiDownload } from "react-icons/fi";
 
 interface ButtonProps {
   href: string
@@ -12,11 +13,12 @@ export default function Button({ href, children, download = false }: ButtonProps
       <motion.a
         href={href}
         download={download}
-        className="inline-block rounded-xl px-5 py-3 text-sm font-nav font-semibold text-white bg-accent shadow"
+        className="flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-nav font-semibold text-white bg-accent shadow"
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
       >
         {children}
+        <FiDownload size={20} aria-hidden="true" />
       </motion.a>
     </div>
   )

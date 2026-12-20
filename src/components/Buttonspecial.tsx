@@ -1,4 +1,5 @@
 import { motion } from 'motion/react'
+import { FiArrowUpRight } from 'react-icons/fi'
 
 interface ButtonProps {
   href: string
@@ -13,11 +14,12 @@ export default function Buttonspecial({ href, children, external = false }: Butt
         href={href}
         target={external ? '_blank' : undefined}
         rel={external ? 'noopener noreferrer' : undefined}
-        className="inline-block rounded-xl px-5 py-3 text-sm font-nav font-semibold text-white bg-teal shadow"
+        className="flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-nav font-semibold text-white bg-teal shadow"
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
       >
         {children}
+         <FiArrowUpRight size={20} aria-hidden="true" />
       </motion.a>
     </div>
   )

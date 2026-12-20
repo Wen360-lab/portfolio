@@ -8,12 +8,14 @@
   /* Palette complète de la charte graphique */
   --blue-light: #8ECAE6;
   --teal: #219EBC;
+  --teal-dark: #18758f;
   --navy: #023047;
   --yellow: #FFB703;
   --orange: #EB6101;
   --white: #FFFFFF;
   --black: #000000;
   --gray: #666666;
+  --king: #085267;
   --dark: var(--navy);
   --titre-hero: var(--blue-light);
 
@@ -62,6 +64,7 @@
     --surface: #000000;
     --gray: #E8F4FA;
     --dark: #E8F4FA;
+    --king: #FFFFFF;
     --blue-light: var(--navy); 
     --titre-hero: var(--teal);
     --bg-dark: var(--navy);
@@ -125,9 +128,19 @@ p {
 }
 
 .police {
-  font-family:  var(--nav-font);
+  font-family: var(--nav-font);
+  font-size: clamp(1.75rem, 7vw, 4rem);
+  font-weight: 800;
+  line-height: 1.25;
 }
 
+.police-2 {
+  font-family: var(--nav-font);
+  font-size: clamp(1rem, 7vw, 1.75rem);
+  font-weight: 600;
+  color: var(--king);
+
+}
 
 
 @theme {
@@ -141,8 +154,21 @@ p {
   --color-white: var(--white);
   --color-black: var(--black);
   --color-gray: var(--gray);
+  --color-king: var(--king);
+  --color-teal-dark: var(--teal-dark);
 
   --color-accent: var(--color-orange);
   --color-text-dark: var(--color-navy);
+}
+
+.timbre {
+  mask:
+    radial-gradient(circle 10px at 50% 0, transparent 98%, #000) top / 24px 51% repeat-x,
+    radial-gradient(circle 10px at 50% 100%, transparent 98%, #000) bottom / 24px 51% repeat-x;
+}
+
+
+section[id], #accueil {
+  scroll-margin-top: 5rem;
 }
 

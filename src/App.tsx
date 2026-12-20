@@ -12,8 +12,10 @@ function App() {
   return (
     <>
      <Header/>
-     <Hero/>
-     <About/>
+     <div  id="accueil">
+      <Hero/>
+      <About/>
+     </div>
      <Competences/>
      <Technologies/>
      <Projets/>
