@@ -36,7 +36,7 @@ export default function About() {
 
                 {/* La description */}
                 <motion.p 
-                    className='pt-2 pb-2 text-gray text-left font-nav flex md:pt-8 md:pb-8'
+                    className='pt-2 pb-2 text-gray text-left flex md:pt-8 md:pb-8'
                     initial={{opacity:0, y:20}}
                     whileInView={{opacity:1, y:0}}
                     viewport={{ once: true }}
