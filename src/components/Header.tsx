@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'motion/react'
-import { FiMenu, FiX, FiDownload } from 'react-icons/fi'
+import { FiDownload, FiArrowUpRight } from 'react-icons/fi'
+import { HiXMark, HiBars2 } from "react-icons/hi2";
 import ThemeToggle from './ThemeToggle'
 
 
@@ -36,7 +37,7 @@ export default function Header() {
           className="lg:hidden text-orange"
           aria-label="Menu"
         >
-          {isOpen ? <FiX size={30} /> : <FiMenu size={30} />}
+          {isOpen ? <HiXMark size={30} /> : <HiBars2 size={30} />}
         </button>
       </header>
 
@@ -63,13 +64,39 @@ export default function Header() {
             <hr />
             <li className="hover:text-orange duration-300"><a href="#contacts" onClick={() => setIsOpen(false)}>Contacts</a></li>
             <hr />
-            <li>
+            <li
+              className='flex flex-col gap-5 mt-4'
+            
+            >
+              {/* Bouton Télécharger mon CV */}
               <a href={`${BASE}CV_MAKANAGA_ETCHOU_WEN_JOANEL.pdf`}
                 download
-                className="flex items-center justify-center gap-3 rounded-xl px-5 py-3 text-sm font-semibold text-white bg-accent shadow  hover:bg-teal duration-300"
+                className="flex items-center justify-center gap-3 rounded-full px-5 py-3 text-sm font-semibold text-white bg-accent shadow  hover:bg-teal duration-300"
               >
                 Télécharger mon CV
                 <FiDownload size={20} aria-hidden="true" />
+              </a> 
+
+
+              {/* Bouton Envoyer un message (mail) */}
+              <a href='https://mail.google.com/mail/?view=cm&to=wenetchou330@gmail.com' 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-3 rounded-full px-5 py-3 text-sm font-semibold text-accent border-2 border-accent shadow  hover:bg-teal duration-300"
+              >
+                Envoyer un message
+                <FiArrowUpRight size={20} aria-hidden="true" />
+              </a>  
+
+              
+              {/* Bouton Consulter mon Github */}
+              <a href='https://github.com/Wen360-lab'
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-3 px-5 py-3 text-sm font-semibold text-accent underline hover:bg-teal duration-300"
+              >
+                Consulter mon Github
+                <FiArrowUpRight  size={20} aria-hidden="true" />
               </a>
             </li>
           </motion.ul>

@@ -56,8 +56,8 @@ export default function About() {
                     viewport={{ once: true }}
                     transition={{duration: 0.8, delay: 0.7}} 
                 >
-                    <Button href={`${BASE}CV_MAKANAGA_ETCHOU_WEN_JOANEL.pdf`} download>Télécharger mon cv</Button>
                     <Buttonspecial href='https://github.com/Wen360-lab' external>Consulter mon Github</Buttonspecial>
+                    <Button href={`${BASE}CV_MAKANAGA_ETCHOU_WEN_JOANEL.pdf`} download>Télécharger mon cv</Button>
                 </motion.div>
 
                 {/* La ligne qui les séparent (Bouton et Stats) */}
