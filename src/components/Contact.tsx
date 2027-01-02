@@ -108,7 +108,7 @@ export default function Contact() {
 
         {/* Copyright */}
         <p className="text-gray/70 text-sm text-center">
-          ©2026 Portfolio MAKANAGA-ETCHOU Wen-Joanel
+          ©2027 Portfolio MAKANAGA-ETCHOU Wen-Joanel
         </p>
         <p className="text-gray/50 text-sm text-center">
           Conception et réalisation par MAKANAGA-ETCHOU Wen-Joanel

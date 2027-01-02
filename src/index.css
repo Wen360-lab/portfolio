@@ -95,6 +95,8 @@ body {
 
 html {
   overflow-x: hidden;
+  scrollbar-width: auto;
+  scrollbar-color: var(--accent) #f1f1f1;
 }
 
 
